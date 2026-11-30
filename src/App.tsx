@@ -5,6 +5,8 @@ import About from './pages/About';
 import Layout from './pages/Layout';
 import TodoById from './pages/TodoById';
 import Todos from './pages/Todos';
+import Login from './pages/Login';
+import Auth from './pages/Auth';
 
 const App = () => {
 
@@ -19,16 +21,31 @@ const App = () => {
            },
               {
                   path: "/about",
-                  element: <About/>,
-                },
+                  element:<Auth>
 
+                    <About/>
+                  </Auth>
+                    ,
+                },
+                {
+                  path: "/login",
+                  element: <Login/>,
+                },
                 {
                     path:"todos",
-                    element:<Todos/>
+                    element:
+                    <Auth>
+
+                    <Todos/>
+                    </Auth>
                 },
                 {
                     path:"todos/:id",
-                    element:<TodoById/>
+                    element:
+                    <Auth>
+                      
+                    <TodoById/>
+                    </Auth>
                 },
 
            ]
